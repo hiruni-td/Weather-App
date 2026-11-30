@@ -35,6 +35,22 @@
             </svg>
             <span>Weather App</span>
         </a>
+        <button id="menu" class="btn" aria-label="Menu" aria-expanded="false">Menu</button>
+        <div class="bar">
+            <form id="sf" class="search" autocomplete="off">
+                <input id="q" type="search" placeholder="Search any city" aria-label="Search city">
+                <button class="btn pri" type="submit">Search</button>
+                <div id="sug" class="sug" hidden></div>
+            </form>
+            <button id="loc" class="btn" data-tip="Use my location">My location</button>
+            <div class="seg" id="ut" data-tip="Temperature"><button data-v="c">°C</button><button data-v="f">°F</button>
+            </div>
+            <div class="seg" id="uw" data-tip="Wind speed"><button data-v="kmh">km/h</button><button
+                    data-v="mph">mph</button><button data-v="ms">m/s</button></div>
+            <button id="theme" class="btn" data-tip="Light / dark">Theme</button>
+        </div>
+    </header>
+
 
 
 
