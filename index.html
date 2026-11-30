@@ -51,13 +51,35 @@
         </div>
     </header>
 
+    <main id="app">
+        <section class="hero">
+            <div class="hl-left">
+                <p class="loc"><span id="city" class="sk">Loading</span><small id="country"></small></p>
+                <p class="clock" id="clock"></p>
+                <div class="tempwrap"><span id="ico" class="bigic"></span>
+                    <h1 id="temp" class="sk">--°</h1>
+                </div>
+                <p id="cond" class="cond sk">Fetching forecast</p>
+                <p class="sub" id="feels"></p>
+                <p class="sum" id="sum"></p>
+                <div class="acts">
+                    <button id="save" class="btn pri" data-tip="Save to favourites">Save city</button>
+                    <button id="copy" class="btn" data-tip="Copy a link to this forecast">Copy link</button>
+                    <button id="share" class="btn">Share</button>
+                    <button id="refresh" class="btn" data-tip="Fetch latest data">Refresh</button>
+                </div>
+            </div>
+            <aside class="glass aq" id="aq"></aside>
+        </section>
 
 
 
 
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-    <script src="app.js"></script>
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+        <script src="app.js"></script>
 </body>
 
 </html>
